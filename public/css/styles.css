@@ -745,6 +745,9 @@ img {
   margin-top: 48px;
   padding-top: 24px;
 }
+.honeypot {
+  display: none;
+}
 
 @media (max-width: 768px) {
   h1 {
